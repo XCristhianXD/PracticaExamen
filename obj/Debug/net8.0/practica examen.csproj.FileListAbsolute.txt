@@ -1,0 +1,33 @@
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/appsettings.Development.json
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/appsettings.json
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/practica examen
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/practica examen.deps.json
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/practica examen.runtimeconfig.json
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/practica examen.dll
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/practica examen.pdb
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/papu/Documentos/practica examen/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.csproj.AssemblyReference.cache
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.GeneratedMSBuildEditorConfig.editorconfig
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.AssemblyInfoInputs.cache
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.AssemblyInfo.cs
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.csproj.CoreCompileInputs.cache
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.MvcApplicationPartsAssemblyInfo.cs
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.MvcApplicationPartsAssemblyInfo.cache
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/staticwebassets.build.json
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/staticwebassets.development.json
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/staticwebassets/msbuild.practica examen.Microsoft.AspNetCore.StaticWebAssets.props
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/staticwebassets/msbuild.build.practica examen.props
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.practica examen.props
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.practica examen.props
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/staticwebassets.pack.json
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/scopedcss/bundle/practica examen.styles.css
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.csproj.CopyComplete
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.dll
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/refint/practica examen.dll
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.pdb
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/practica examen.genruntimeconfig.cache
+/home/papu/Documentos/practica examen/obj/Debug/net8.0/ref/practica examen.dll
